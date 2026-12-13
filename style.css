@@ -94,3 +94,8 @@ p {
   background-color: #83a598;
   color: #1d2021
 }
+
+.footer-image {
+    /*border: 1px solid black;*/
+    text-align: center;
+}
